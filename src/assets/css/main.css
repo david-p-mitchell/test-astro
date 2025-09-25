@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+:root {
+  --primary-color: #84c4f4;
+  --primary-hover: #125a83;
+  --text-color: white;
+  --submenu-bg: white;
+  --submenu-text: #374151;
+  --submenu-hover: #f3f4f6;
+  --mobile-bg: #ffff;
+  --nav-text-color: #000;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/src/assets/fonts/InterTight-Regular.ttf') format('truetype'),
+       url('/src/assets/fonts/InterTight-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+p {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  }
+
+  
+
+.demo-section {
+  background: white;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.content {
+		padding: 0.5rem 2rem;
+		line-height: 1.6;
+		background: white;
+		position: relative;
+		z-index: 1;
+	}
+
+.hero-container {
+  overflow: hidden;  /* crop any overflow from object-fit */
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* fills the container while maintaining aspect ratio */
+}
