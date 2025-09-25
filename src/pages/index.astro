@@ -1,11 +1,37 @@
 ---
+import { Image } from 'astro:assets';
 import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import enonChurch from '/src/assets/images/enonChurch.webp';
+import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout>
-	<Welcome />
+<Layout 
+	title="Enon Baptist Church | Home"
+	metaDescription="We are an Independent Evangelical Reformed Baptist church in Chatham, Medway, Kent, seeking to glorify God and share the gospel of Christ."
+ >
+
+
+<div class="hero-container">
+  <Image
+    src={enonChurch}
+    alt="Church Building"
+    class="hero-image"
+    width={1600}
+    height={900}
+	widths={[480, 768, 1200, 1600]}
+    formats={['avif', 'webp', 'jpeg']}
+    sizes="100vw"
+    loading="eager"
+    placeholder="blur"
+	decoding="async"
+  />
+</div>
+
+
+	<h1> Welcome to Enon Baptist Church </h1>
+	<div class="content">
+		<p>We are a group of people who meet together to worship God. We are concerned for one another and those who live around us. We believe the Bible to be God’s Word that is relevant to all areas of our life. In particular, we have a personal belief in Jesus Christ and through him have a real relationship with God.</p>
+	</div>
 </Layout>
+
